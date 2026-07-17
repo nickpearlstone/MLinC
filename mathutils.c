@@ -5,22 +5,18 @@ int square(int n) {
     return n*n;
 }
 
-int sum_of_squares(int from, int to, int* cnt){
-    int sum = 0;
-    *cnt = 0;
-    for (int i = from; i<=to; i++){
-        if (i%3 == 0){
-            printf("%d is divisible by 3\n", i);
-        }
-        else{
-            printf("%d squared is %d\n", i, square(i));
-            sum += square(i);
-            (*cnt)++;
-        }
+double dot(double *a, double *b, int length){
+    double sum = 0;
+    for (int i=0; i<length; i++){
+        sum += a[i] * b[i];
     }
     return sum;
 }
 
-double average(int sum, int cnt){
-    return sum/(double)cnt;
+double mean_of_array(double *v, int length){
+    double sum = 0;
+    for (int i=0; i<length; i++){
+        sum += v[i];
+    }
+    return sum/length;
 }
