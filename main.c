@@ -7,9 +7,10 @@ Meanwhile, keep a running sum of all the squares you printed (skip the divisible
 and after the loop ends, print the total once.*/
 
 int main(){
-    int cnt = 0;
-    int sum = sum_of_squares(1,20, &cnt);
-    printf("sum of squares: %d\n", sum);
-    printf("average of squares: %f\n", average(sum,cnt));
-    return 0;
+    double a[3] = {.5,.5,.5};
+    double b[3] = {1.0,1.0,1.0};
+    int length = 3;
+    double sum = dot(a, b, length);
+    double avg = mean_of_array(a, length);
+    printf("Sum: %f | Avg: %f", sum, avg);
 }

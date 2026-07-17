@@ -2,8 +2,7 @@
 #define MATHUTILS_H
 
 int square(int n);
-int sum_of_squares(int from, int to, int* cnt);
-double average(int sum, int cnt);
-
+double dot(double *a, double *b, int length);
+double mean_of_array(double *v, int length);
 
 #endif
