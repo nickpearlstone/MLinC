@@ -17,6 +17,8 @@ typedef struct{
 
 Tensor zeroes(int *dims, int length_dims);
 void print_tensor(const Tensor *tensor);
+void print_row(const Tensor *tensor, int dim, int start);
 void free_tensor(Tensor *t);
+Tensor rand_ndarray(int *dims, int length_dims);
 
 #endif
